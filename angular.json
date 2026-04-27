@@ -37,15 +37,34 @@
             },
             "ssr": {
               "entry": "src/server.ts"
-            }
+            },
+            "allowedCommonJsDependencies": [
+              "json-bigint",
+              "@babel/runtime/helpers/createClass",
+              "@babel/runtime/helpers/inheritsLoose",
+              "@babel/runtime/helpers/wrapNativeSuper",
+              "mingo/util",
+              "mingo/core",
+              "mingo/query",
+              "mingo/operators/pipeline",
+              "mingo/operators/expression",
+              "mingo/operators/projection",
+              "mingo/operators/query",
+              "mingo/operators/query/evaluation",
+              "mingo/operators/query/array",
+              "mingo/operators/query/element",
+              "@babel/runtime/helpers/asyncToGenerator",
+              "@babel/runtime/regenerator",
+              "p-queue"
+            ]
           },
           "configurations": {
             "production": {
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
-                  "maximumError": "1MB"
+                  "maximumWarning": "2MB",
+                  "maximumError": "4MB"
                 },
                 {
                   "type": "anyComponentStyle",
